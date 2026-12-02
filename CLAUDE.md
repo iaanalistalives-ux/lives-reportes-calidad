@@ -21,3 +21,6 @@ Solo lectura. Lo decide la función de permiso `escaneos_puede_ver`.
 
 ## Pendientes vistos al escribir esto (21/10/2026)
 - Código sin uso: `TOPE` y `mas()` ("ver más"), reemplazados por la regla 500.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `index.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `ESA-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
